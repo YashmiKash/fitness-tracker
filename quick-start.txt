@@ -1,0 +1,20 @@
+=== QUICK START COMMANDS ===
+
+1. CREATE PROJECT FOLDER:
+   mkdir C:\xampp\htdocs\fit-platform
+
+2. NAVIGATE TO PROJECT:
+   cd C:\xampp\htdocs\fit-platform
+
+3. CREATE FOLDER STRUCTURE:
+   mkdir config classes includes admin assets assets\css assets\js assets\images api scripts
+
+4. START XAMPP:
+   - Open XAMPP Control Panel
+   - Start Apache and MySQL services
+
+5. ACCESS PROJECT:
+   - Open browser: http://localhost/fit-platform/
+
+6. TEST DATABASE:
+   - Go to: http://localhost/fit-platform/test-db-connection.php

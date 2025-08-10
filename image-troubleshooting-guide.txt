@@ -1,0 +1,65 @@
+=== FIT PLATFORM - IMAGE TROUBLESHOOTING GUIDE ===
+
+## STEP 1: Check Your Directory Structure
+Your folder structure should look like this:
+
+C:\xampp\htdocs\fit-platform\
+├── assets\
+│   └── images\
+│       └── products\
+│           ├── premium-whey-protein.jpg
+│           ├── resistance-bands-set.jpg
+│           ├── yoga-mat-pro.jpg
+│           ├── pre-workout-energy.jpg
+│           ├── adjustable-dumbbells.jpg
+│           ├── fitness-tracker-watch.jpg
+│           ├── workout-tank-top.jpg
+│           ├── protein-shaker-bottle.jpg
+│           ├── foam-roller.jpg
+│           ├── creatine-monohydrate.jpg
+│           ├── kettlebell-set.jpg
+│           ├── sports-water-bottle.jpg
+│           ├── workout-gloves.jpg
+│           ├── jump-rope.jpg
+│           └── multivitamin.jpg
+
+## STEP 2: Test Image Access
+1. Go to: http://localhost/fit-platform/test-images.php
+2. This will show you exactly what's wrong
+
+## STEP 3: Check File Names
+Make sure your image files are named EXACTLY as shown above:
+- All lowercase
+- Use hyphens (-) not spaces
+- Include the .jpg extension
+
+## STEP 4: Check File Permissions
+Right-click on the images folder → Properties → Security
+Make sure "Everyone" has Read permissions
+
+## STEP 5: Test Direct Access
+Try accessing an image directly in your browser:
+http://localhost/fit-platform/assets/images/products/premium-whey-protein.jpg
+
+If this doesn't work, the problem is with file location or permissions.
+
+## STEP 6: Enable Debug Mode
+Go to: http://localhost/fit-platform/products.php?debug=1
+This will show debug information to help identify the issue.
+
+## COMMON ISSUES:
+
+❌ WRONG: C:\xampp\htdocs\assets\images\products\
+✅ CORRECT: C:\xampp\htdocs\fit-platform\assets\images\products\
+
+❌ WRONG: Premium Whey Protein.jpg
+✅ CORRECT: premium-whey-protein.jpg
+
+❌ WRONG: File permissions not set
+✅ CORRECT: Files readable by web server
+
+## STEP 7: Alternative Solution
+If images still don't work, you can:
+1. Put images in a different folder
+2. Update the database with full URLs
+3. Use the admin panel to upload images

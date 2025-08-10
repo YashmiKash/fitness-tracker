@@ -1,0 +1,83 @@
+=== FIT PLATFORM - IMAGE STORAGE GUIDE ===
+
+## 1. LOCAL STORAGE (Recommended for Development)
+
+Directory Structure:
+htdocs/fit-platform/
+├── assets/
+│   └── images/
+│       ├── products/          ← Product images
+│       ├── workouts/          ← Workout images  
+│       ├── users/             ← User profile images
+│       └── categories/        ← Category images
+
+File Permissions:
+- Make sure the images folder is writable (755 or 777)
+- PHP needs write access to upload files
+
+## 2. CLOUD STORAGE OPTIONS
+
+### Option A: Cloudinary (Free tier available)
+- Sign up at cloudinary.com
+- Get API credentials
+- Use their PHP SDK for uploads
+- Automatic image optimization
+
+### Option B: AWS S3
+- Create S3 bucket
+- Set up IAM user with S3 permissions
+- Use AWS SDK for PHP
+
+### Option C: Google Cloud Storage
+- Create Google Cloud project
+- Enable Cloud Storage API
+- Use Google Cloud PHP client
+
+## 3. IMAGE OPTIMIZATION
+
+Recommended settings:
+- Max file size: 5MB
+- Allowed formats: JPG, PNG, WebP, GIF
+- Resize large images to max 800x600
+- Compress images to reduce file size
+
+## 4. SECURITY CONSIDERATIONS
+
+- Validate file types (not just extensions)
+- Scan for malware
+- Use unique filenames to prevent conflicts
+- Store outside web root if possible
+- Implement rate limiting for uploads
+
+## 5. BACKUP STRATEGY
+
+- Regular backups of images folder
+- Consider cloud storage for automatic backups
+- Version control for important images
+
+## 6. CURRENT IMPLEMENTATION
+
+The system currently supports:
+✅ Local file uploads to /assets/images/products/
+✅ File type validation
+✅ File size limits (5MB)
+✅ Unique filename generation
+✅ Image preview in admin panel
+✅ Automatic path storage in database
+
+## 7. USAGE INSTRUCTIONS
+
+1. Access admin panel: /admin/manage-products.php
+2. Click "Add Product" or "Edit" existing product
+3. Click "Choose File" in image section
+4. Select image file (JPG, PNG, GIF, WebP)
+5. Image uploads automatically and shows preview
+6. Save product to store image path in database
+
+## 8. TROUBLESHOOTING
+
+Common issues:
+- Permission denied: Check folder permissions (755)
+- File too large: Increase PHP upload_max_filesize
+- Upload fails: Check PHP error logs
+- Images not showing: Verify file paths and permissions

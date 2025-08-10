@@ -1,0 +1,26 @@
+=== PROJECT ACCESS URLS ===
+
+Main Site:
+http://localhost/fit-platform/
+
+User Pages:
+http://localhost/fit-platform/index.html          ← Landing page
+http://localhost/fit-platform/login.php           ← User login
+http://localhost/fit-platform/register.php        ← User registration
+http://localhost/fit-platform/dashboard.php       ← User dashboard
+http://localhost/fit-platform/workouts.php        ← Workout plans
+http://localhost/fit-platform/products.php        ← Product catalog
+http://localhost/fit-platform/cart.php            ← Shopping cart
+
+Admin Pages:
+http://localhost/fit-platform/admin/              ← Admin dashboard
+http://localhost/fit-platform/admin/products.php  ← Product management
+http://localhost/fit-platform/admin/orders.php    ← Order management
+http://localhost/fit-platform/admin/users.php     ← User management
+
+Database:
+http://localhost/phpmyadmin                        ← phpMyAdmin
+Database name: fit_platform
+
+Testing:
+http://localhost/fit-platform/test-db-connection.php ← DB test

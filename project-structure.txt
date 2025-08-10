@@ -1,0 +1,53 @@
+htdocs/
+└── fit-platform/                    ← Main project folder name
+    ├── index.html                   ← Landing page (entry point)
+    ├── login.php                    ← User login page
+    ├── register.php                 ← User registration page
+    ├── dashboard.php                ← User dashboard
+    ├── logout.php                   ← Logout handler
+    ├── workouts.php                 ← Workout plans page
+    ├── products.php                 ← Products catalog page
+    ├── cart.php                     ← Shopping cart page
+    ├── checkout.php                 ← Checkout page
+    ├── profile.php                  ← User profile page
+    ├── test-db-connection.php       ← Database test file
+    │
+    ├── config/                      ← Configuration files
+    │   └── database.php             ← Database connection
+    │
+    ├── classes/                     ← PHP classes
+    │   ├── User.php                 ← User management
+    │   ├── Product.php              ← Product management
+    │   ├── Order.php                ← Order management
+    │   ├── WorkoutPlan.php          ← Workout management
+    │   └── Cart.php                 ← Shopping cart class
+    │
+    ├── includes/                    ← Include files
+    │   ├── auth.php                 ← Authentication functions
+    │   ├── header.php               ← Common header
+    │   ├── footer.php               ← Common footer
+    │   └── functions.php            ← Utility functions
+    │
+    ├── admin/                       ← Admin panel
+    │   ├── index.php                ← Admin dashboard
+    │   ├── products.php             ← Product management
+    │   ├── orders.php               ← Order management
+    │   ├── users.php                ← User management
+    │   └── workouts.php             ← Workout management
+    │
+    ├── assets/                      ← Static assets
+    │   ├── css/
+    │   │   └── custom.css           ← Custom styles
+    │   ├── js/
+    │   │   └── main.js              ← JavaScript functions
+    │   └── images/                  ← Image uploads
+    │
+    ├── api/                         ← API endpoints
+    │   ├── add-to-cart.php          ← Add to cart API
+    │   ├── remove-from-cart.php     ← Remove from cart API
+    │   └── update-cart.php          ← Update cart API
+    │
+    └── scripts/                     ← Database scripts
+        ├── 01-create-database.sql   ← Database creation
+        ├── 02-create-tables.sql     ← Table creation
+        └── 03-insert-sample-data.sql ← Sample data

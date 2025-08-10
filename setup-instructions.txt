@@ -1,0 +1,21 @@
+=== SETUP INSTRUCTIONS FOR XAMPP/WAMP ===
+
+1. CREATE PROJECT FOLDER:
+   - Navigate to: C:\xampp\htdocs\ (Windows) or /Applications/XAMPP/htdocs/ (Mac)
+   - Create new folder: "fit-platform"
+   - Full path: C:\xampp\htdocs\fit-platform\
+
+2. ACCESS YOUR PROJECT:
+   - URL: http://localhost/fit-platform/
+   - Landing page: http://localhost/fit-platform/index.html
+   - Login page: http://localhost/fit-platform/login.php
+   - Admin panel: http://localhost/fit-platform/admin/
+
+3. FILE PERMISSIONS:
+   - Make sure all PHP files have read/write permissions
+   - Images folder should be writable for uploads
+
+4. DATABASE SETUP:
+   - Access phpMyAdmin: http://localhost/phpmyadmin
+   - Create database: fit_platform
+   - Import SQL files from scripts/ folder
